@@ -4,6 +4,7 @@
 COMMIT    VERSION   NOTES STORAGE
 =====================================
 
+dd9c364   2.1       sync.notes: array
 64a7d2a   2.0.2     sync.notes: array
 7c9940e   2.0.1     sync.notes: array
 dd11009   2.0       sync.notes: array
